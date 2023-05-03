@@ -25,7 +25,7 @@ Now that we understand why regular detailing is important for trucks, let's take
 
 1. Use a Protective Coating: Applying a protective coating to your truck can help to protect it from the elements and prevent rust and other damage.
 
-H3: Finding the Best Truck Detailing Near You
+## Finding the Best Truck Detailing Near You
 
 Now that you know the best practices for maintaining a clean truck through regular detailing, you may be wondering where to find the best truck detailing near you. Here are some tips to help you find the right service:
 
